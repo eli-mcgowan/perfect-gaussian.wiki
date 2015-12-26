@@ -12,7 +12,7 @@ Low Range | High Range | Completed | Time | Instance
 1100 | 1199 | Yes | 32h 49m 39s | Windows 1043ac3 (Dec 21)
 1200 | 1299 | Yes  |  55h 11m 2s | Windows 1043ac3 (Dec 21)
 1300 | 1328 | Yes  | 19h 11m 6s | Windows 1043ac3 (Dec 21)
-1329 | 1399 | In Progress (1386) | 27h 34m 48s | Windows 1043ac3 (Dec 21)
+1329 | 1399 | Yes | 38h 51m 53s | Windows 1043ac3 (Dec 21)
 1400 | 1499 | In Progress (1470) | 64h 35m 28s  | Windows 1043ac3 (Dec 21)
 1500 | 1599 | In Progress (1558) | 60h 7m 59s  | Windows 1043ac3 (Dec 21)
 1600 | 1649 | Yes | 41h 47m 30s  | Windows 1043ac3 (Dec 21)
