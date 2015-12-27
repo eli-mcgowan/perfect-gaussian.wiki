@@ -24,7 +24,7 @@ Low Range | High Range | Completed | Time | Instance
 1800 | 1849 | Yes  | 69h 26m 41s | Linux 1043ac3 (Dec 21)
 1850 | 1874 | In Progress (1859)  | 10h 47m 15s | Linux 1043ac3 (Dec 21)
 1875 | 1899 | In Progress (1884) | 10h 28m 0s | Linux 1043ac3 (Dec 21)
-1900 | 1949 | In Progress (1944)  | 73h 10m 23s | Linux 1043ac3 (Dec 21)
+1900 | 1949 | Yes  | 82h 17m 21s | Linux 1043ac3 (Dec 21)
 1950 | 1974 | In Progress (1957) | 10h 14m 34s | Linux 1043ac3 (Dec 21)
 1975 | 1999 | In Progress (1981) | 10h 3m 24s | Linux 1043ac3 (Dec 21)
 2000 | 2007| Yes  | 10h 44m 55s | Linux 1043ac3 (Dec 21)
