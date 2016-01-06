@@ -18,8 +18,8 @@ Low Range | High Range | Completed | Time | Instance
 1600 | 1699 | Yes | 99h 36m 37s*  | Windows 1043ac3 (Dec 21)
 1700 | 1749 | Yes | 71h 1m 13s  | Windows 1043ac3 (Dec 21)
 1750 | 1799| Yes | 71h 42m 43s | Linux 1043ac3 (Dec 21)
-1800 | 1849 | Yes  | 136h 43m 34s* | Linux 1043ac3 (Dec 21)
-1900 | 1949 | Yes  | 175h 27m 39s* | Linux 1043ac3 (Dec 21)
+1800 | 1899 | Yes  | 136h 43m 34s* | Linux 1043ac3 (Dec 21)
+1900 | 1999 | Yes  | 175h 27m 39s* | Linux 1043ac3 (Dec 21)
 2000 | 2007| Yes  | 10h 44m 55s | Linux 1043ac3 (Dec 21)
 2100 | 2106| Yes | 11h 14m 17s | Linux 1043ac3 (Dec 21)
 
