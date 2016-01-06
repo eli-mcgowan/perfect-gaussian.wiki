@@ -23,4 +23,4 @@ Low Range | High Range | Completed | Time | Instance
 2000 | 2007| Yes  | 10h 44m 55s | Linux 1043ac3 (Dec 21)
 2100 | 2106| Yes | 11h 14m 17s | Linux 1043ac3 (Dec 21)
 
-* Distributed over multiple servers
+(*) Distributed over multiple servers
