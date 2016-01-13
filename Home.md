@@ -2,6 +2,14 @@
 
 Some free Amazon Servers have been set up (t2.micro) and are running through various set of the numbers. Assuming that the code is correct, the current progress is in the table below. (a range of 800 to 899 means every number a + bi has been tested where a is in the range {800 ... 899} and b is in the range {0 ... 899}; and every number a + bi has been tested where a is in the range {0 ... 899} and b is in the range {800 ... 899}). 
 
+### Using Square Root Algorithm
+Low Range | High Range | Completed | Time | Instance
+----------|------------|-----------|------|---------
+2 | 10000 | Yes | 15h 30m 57s | Windows 0eeba2b (Jan 12)
+100001 | 20000 | In Progress | n/a | Windows 0eeba2b (Jan 12)
+
+### Using Brute Force Algorithm
+The versions tested below have a know bug that would incorrectly factor a + 0i
 Low Range | High Range | Completed | Time | Instance
 ----------|------------|-----------|------|---------
 2 | 699 | Yes | 14h 14m 38s | Windows 1043ac3 (Dec 21)
