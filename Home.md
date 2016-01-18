@@ -3,16 +3,13 @@
 Some free Amazon Servers have been set up (t2.micro) and are running through various set of the numbers. Assuming that the code is correct, the current progress is in the table below. (a range of 800 to 899 means every number a + bi has been tested where a is in the range {800 ... 899} and b is in the range {0 ... 899}; and every number a + bi has been tested where a is in the range {0 ... 899} and b is in the range {800 ... 899}). 
 
 ### Using Square Root Algorithm
+(For some reason the Linux machines are considerably slower at this algorithm, rendering them fairly useless)
+
 Low Range | High Range | Completed | Time | Instance
 ----------|------------|-----------|------|---------
 2 | 10000 | Yes | 15h 30m 57s | Windows 0eeba2b (Jan 12)
 10001 | 20000 | In Progress(13811) | 24h 13m 25s | Windows 0eeba2b (Jan 12)
-20001 | 25000 | In Progress|  | Linux 0eeba2b (Jan 12)
-25001 | 30000 | In Progress|  | Linux 0eeba2b (Jan 12)
-30001 | 32500 | In Progress|  | Linux 0eeba2b (Jan 12)
-32501 | 35000 | In Progress|  | Linux 0eeba2b (Jan 12)
-35001 | 37500 | In Progress|  | Linux 0eeba2b (Jan 12)
-37501 | 40000 | In Progress|  | Linux 0eeba2b (Jan 12)
+
 
 ### Using Brute Force Algorithm
 The versions tested below have a know bug that would incorrectly factor a + 0i
