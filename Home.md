@@ -13,6 +13,7 @@ Low Range | High Range | Completed | Time | Instance
 
 ### Using Brute Force Algorithm
 The versions tested below have a know bug that would incorrectly factor a + 0i
+
 Low Range | High Range | Completed | Time | Instance
 ----------|------------|-----------|------|---------
 2 | 699 | Yes | 14h 14m 38s | Windows 1043ac3 (Dec 21)
