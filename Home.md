@@ -8,7 +8,7 @@ Some free Amazon Servers have been set up (t2.micro) and are running through var
 Low Range | High Range | Completed | Time | Instance
 ----------|------------|-----------|------|---------
 2 | 10000 | Yes | 15h 30m 57s | Windows 0eeba2b (Jan 12)
-10001 | 20000 | In Progress(13811) | 24h 13m 25s | Windows 0eeba2b (Jan 12)
+10001 | 20000 | In Progress(16626) | 141h 58m 30s | Windows 0eeba2b (Jan 12)
 
 
 ### Using Brute Force Algorithm
